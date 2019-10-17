@@ -8,5 +8,7 @@
 - pull the studybuddy docker image: `docker pull rainerino/studybuddy`
 
 ## VScode
+- Docker: if you don't want to remember all the contains, this extension will visualize them for you. 
+ 
 
 ## Android Studio
