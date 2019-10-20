@@ -5,10 +5,24 @@
 - enable the experimental feature: https://github.com/nodejs/docker-node/issues/941
 - open PowerShell with window key + r
 - type in `docker --version`, make sure that it runs. 
-- pull the studybuddy docker image: `docker pull rainerino/studybuddy`
 
 ## VScode
 - Docker: if you don't want to remember all the contains, this extension will visualize them for you. 
  
+## Database
+- run mysql docker.
+> ```bash
+> docker-compose up db #run at the same directory with docker-compose.yml
+> ```
+Note that, this will run in the background. 
+
+- database login info
+```bash
+MYSQL_DATABASE: 'backend'
+MYSQL_USER: 'user'
+MYSQL_PASSWORD: 'studybuddy'
+MYSQL_ROOT_PASSWORD: 'admin'
+```
+
 
 ## Android Studio
