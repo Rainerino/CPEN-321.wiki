@@ -12,6 +12,7 @@
 ## Database
 - run mysql docker.
 > ```bash
+> docker-compose up # run the whole backend
 > docker-compose up db #run at the same directory with docker-compose.yml
 > ```
 Note that, this will run in the background. 
