@@ -24,5 +24,12 @@ MYSQL_PASSWORD: 'studybuddy'
 MYSQL_ROOT_PASSWORD: 'admin'
 ```
 
+```bash
+sequelize model:generate --name User --attributes firstName:string,lastName:string,email:string,userName:string,password:string,facebookAPIToken:
+seqelize model:generate --name Calendar --atributes 
+seqelize model:generate --name Event --atributes time:
+seqelize model:generate --name Group --atributes groupname:string,groupId:string, 
+```
+
 
 ## Android Studio
