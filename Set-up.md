@@ -33,3 +33,4 @@ docker rm cpen-321_base_1 # remove the container
 ```bash
 sudo yum groupinstall "Development Tools"
 ```
+https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-1-d67367ac5171
