@@ -45,3 +45,8 @@ sequelize model:generate --name Group --attributes groupname:string,groupId:stri
 
 
 ## Android Studio
+
+## AWS EC2
+```bash
+sudo yum groupinstall "Development Tools"
+```
