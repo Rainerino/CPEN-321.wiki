@@ -34,3 +34,14 @@ docker rm cpen-321_base_1 # remove the container
 sudo yum groupinstall "Development Tools"
 ```
 https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-1-d67367ac5171
+
+run the server
+```bash
+ssh -i "xps15.pem" ec2-user@ec2-18-191-87-244.us-east-2.compute.amazonaws.com
+npm start
+```
+Make sure the database is running
+
+https://cloud.mongodb.com/v2/5dae42de553855dcf515e417#clusters
+
+
