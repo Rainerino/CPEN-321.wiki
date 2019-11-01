@@ -51,4 +51,17 @@ Make sure the database is running
 
 https://cloud.mongodb.com/v2/5dae42de553855dcf515e417#clusters
 
+## Google access
 
+### Step 1
+https://developers.google.com/oauthplayground/
+
+check
+- Google calendar API v3: https://www.googleapis.com/auth/calendar.events.readonly
+- Google OAuth2 API v2: https://www.googleapis.com/auth/userinfo.email
+- Google OAuth2 API v2: https://www.googleapis.com/auth/userinfo.profile
+
+### Step 2
+click: exchange auth code for token
+
+copy `Access Token`
