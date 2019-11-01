@@ -3,7 +3,7 @@ remote rul: [ec2-18-191-87-244.us-east-2.compute.amazonaws.com](ec2-18-191-87-24
 
 database: https://cloud.mongodb.com/v2/5dae42de553855dcf515e417#clusters
 
-documentation: 
+documentation: https://rainerino.github.io/CPEN-321/
 
 ## Docker
 
