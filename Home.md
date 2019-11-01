@@ -1,13 +1,1 @@
-# Study Buddy
----
-Deliverables
-
-|name |description |feedbacks|
----|---|---|
-|M0| | |
-|M1| | |
-|M2| | |
-|M3| | |
-|M4| | |
-| | | |
 
