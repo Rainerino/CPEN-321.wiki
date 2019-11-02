@@ -74,6 +74,8 @@ ex. https://gyazo.com/d17b75cebd3200274fe14e8985f36989
 Do a POST request at http://localhost:3000/users/google-calendar, on success you should receive { "list": "events" } since we aren't returning an actual list yet, but there should be a printout to the command prompt of all ****recurring**** events within the next week. The timezone used is 7 hours ahead so make your dummy events at least 7 hours from this point (but this doesn't matter because recurring events within a week are still captured).
 ex. https://gyazo.com/5e7a2e74dfbc58cb71e8405a1e03ed46
 
+**I want to stress that only recurring events will be printed, so set events to recurring when on the google calendar before doing the request**
+
 User signup and signin (in-app without google) are also working, an example request: https://gyazo.com/739a8ad06f5fe749363a023dafc3df30. As expected, the signup URL is http://localhost:3000/users/signup and signin 
 URL is http://localhost:3000/users/signin
 
