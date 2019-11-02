@@ -67,7 +67,7 @@ click: exchange auth code for token, should be at this page: https://gyazo.com/4
 copy the JSON body and use it as a request to the google endpoints (works for both):
 example JSON body (on the same page that you request for tokens): https://gyazo.com/46b026c3dcf77b1f8fb86237d3836196
 
-###Step 3
+### Step 3
 Do a POST request at http://localhost:3000/users/google-oauth, on success you should receive a JSON Web Token as a response. 
 ex. https://gyazo.com/d17b75cebd3200274fe14e8985f36989
 
