@@ -57,11 +57,11 @@ https://cloud.mongodb.com/v2/5dae42de553855dcf515e417#clusters
 https://developers.google.com/oauthplayground/
 
 check
-- Google calendar API v3: https://www.googleapis.com/auth/calendar.events.readonly
+- Google calendar API v3: https://www.googleapis.com/auth/calendar.readonly
 - Google OAuth2 API v2: https://www.googleapis.com/auth/userinfo.email
 - Google OAuth2 API v2: https://www.googleapis.com/auth/userinfo.profile
 
 ### Step 2
 click: exchange auth code for token
 
-copy `Access Token`
+copy the JSON body and use it as a request to the google oauth endpoint
