@@ -51,7 +51,7 @@ Make sure the database is running
 
 https://cloud.mongodb.com/v2/5dae42de553855dcf515e417#clusters
 
-## Google access
+## Google access/testing
 
 ### Step 1
 https://developers.google.com/oauthplayground/
@@ -62,6 +62,19 @@ check
 - Google OAuth2 API v2: https://www.googleapis.com/auth/userinfo.profile
 
 ### Step 2
-click: exchange auth code for token
+click: exchange auth code for token, should be at this page: https://gyazo.com/4fe9de2ed10ac2cd8cb3f418d52294ae
 
-copy the JSON body and use it as a request to the google oauth endpoint
+copy the JSON body and use it as a request to the google endpoints (works for both):
+example JSON body (on the same page that you request for tokens): https://gyazo.com/46b026c3dcf77b1f8fb86237d3836196
+
+###Step 3
+Do a POST request at http://localhost:3000/users/google-oauth, on success you should receive a JSON Web Token as a response. 
+ex. https://gyazo.com/d17b75cebd3200274fe14e8985f36989
+
+Do a POST request at http://localhost:3000/users/google-calendar, on success you should receive { "list": "events" } since we aren't returning an actual list yet, but there should be a printout to the command prompt of all ****recurring**** events within the next week. The timezone used is 7 hours ahead so make your dummy events at least 7 hours from this point (but this doesn't matter because recurring events within a week are still captured).
+ex. https://gyazo.com/5e7a2e74dfbc58cb71e8405a1e03ed46
+
+User signup and signin (in-app without google) are also working, an example request: https://gyazo.com/739a8ad06f5fe749363a023dafc3df30. As expected, the signup URL is http://localhost:3000/users/signup and signin 
+URL is http://localhost:3000/users/signin
+
+### All trivial cases with respect to duplicate users and trying to sign in without signing up are covered except for when a user tries to sign up with both google and in-app where they have the same email for both. In this case the user is duplicated but there won't be any more duplicates than just those two accounts. ###
