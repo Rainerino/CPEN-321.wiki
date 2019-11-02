@@ -81,4 +81,4 @@ URL is http://localhost:3000/users/signin
 
 ### Step 4
 
-All trivial cases with respect to duplicate users and trying to sign in without signing up are covered, except for when a user tries to sign up with both google and in-app where they have the same email for both. In this case there will be two users with the same email, but there won't be any more duplicates than just those two accounts.
+All trivial cases with respect to duplicate users and trying to sign in without signing up are covered, except for when a user tries to sign up with both google and in-app where they have the same email for both. In this case there will be two users with the same email, but there can't be any more duplicate accounts with that email made after that.
