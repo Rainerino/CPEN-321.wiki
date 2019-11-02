@@ -77,4 +77,6 @@ ex. https://gyazo.com/5e7a2e74dfbc58cb71e8405a1e03ed46
 User signup and signin (in-app without google) are also working, an example request: https://gyazo.com/739a8ad06f5fe749363a023dafc3df30. As expected, the signup URL is http://localhost:3000/users/signup and signin 
 URL is http://localhost:3000/users/signin
 
-### All trivial cases with respect to duplicate users and trying to sign in without signing up are covered except for when a user tries to sign up with both google and in-app where they have the same email for both. In this case the user is duplicated but there won't be any more duplicates than just those two accounts. ###
+### Step 4
+
+All trivial cases with respect to duplicate users and trying to sign in without signing up are covered, except for when a user tries to sign up with both google and in-app where they have the same email for both. In this case there will be two users with the same email, but there won't be any more duplicates than just those two accounts.
