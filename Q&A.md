@@ -1,0 +1,4 @@
+- how to test code (framework, show example and why it didn't work)
+- how to populate database to be testable? Mock database
+- async and await, promise explained
+- code review current codes. 
