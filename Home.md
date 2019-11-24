@@ -38,10 +38,24 @@ docker rm cpen-321_base_1 # remove the container
 
 ## AWS EC2
 ```bash
+sudo yum update
 sudo yum groupinstall "Development Tools"
+sudo yum install zsh
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+git clone https://github.com/Rainerino/CPEN-321.git
+
+# docker
+sudo amazon-linux-extras install docker
+sudo service docker start
+sudo usermod -a -G docker ec2-user
+
+# docker-compose
+sudo curl -L https://github.com/docker/compose/releases/download/1.20.0/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose
+sudo chmod +x /usr/local/bin/docker-compose
 ```
 https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-1-d67367ac5171
-
+https://github.com/ohmyzsh/ohmyzsh
+https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html
 run the server
 ```bash
 ssh -i "xps15.pem" ec2-user@ec2-18-191-87-244.us-east-2.compute.amazonaws.com
