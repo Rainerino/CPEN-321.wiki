@@ -82,3 +82,19 @@ URL is http://localhost:3000/users/signin
 ### Step 4
 
 All trivial cases with respect to duplicate users and trying to sign in without signing up are covered, except for when a user tries to sign up with both google and in-app where they have the same email for both. In this case there will be two users with the same email, but there can't be any more duplicate accounts with that email made after that.
+
+## How JWT Works
+We'll be using the /user/secret endpoint for this tutorial, it's just a dummy endpoint that responds with 
+{"secret":"resource} as the response to indicate that the request worked.
+
+### Step 1
+First we make a request to sign up with a new user or log in with an existing one in order to receive a JWT as part of the response:
+https://i.gyazo.com/d7cf8d4b8cabb8c5d3c56cb7ce0ff17d.png
+
+### Step 2
+Then we copy paste that JWT as a header to /user/secret by naming the key "Authorization" and making its value the JWT: https://i.gyazo.com/17f2483edfac5d66337cd536668bd776.png
+
+### Step 3
+Finally we send the GET request to /user/secret (can be an empty request body) and should receive a response code of 200 and the JSON: https://i.gyazo.com/ca5b62b44297cb96c8a46fe78e4d4400.png
+
+
